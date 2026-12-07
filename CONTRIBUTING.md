@@ -1,26 +1,27 @@
-# Contributing
+# Contributing to AegisGate
 
-Thank you for considering a contribution.
+Thank you for contributing to **AegisGate**!
 
-## Before you start
+## Development Workflow
 
-1. Check the open Issues and existing discussions to avoid duplicate work.
-2. For substantial changes, open an issue describing the problem and proposed approach.
-3. Keep pull requests focused and explain why the change is needed.
+1. Fork the repository and create a descriptive feature branch (`feat/dlp-export` or `fix/routing-cap`).
+2. Install web dependencies and start the local dev server:
+   ```bash
+   npm install
+   npm run dev
+   ```
+3. Before opening a Pull Request, verify TypeScript and production bundling:
+   ```bash
+   npm run typecheck
+   npm run build
+   ```
+4. If your change updates the Android companion in `/app`, verify the Gradle build:
+   ```bash
+   gradle :app:assembleDebug
+   ```
 
-## Pull request checklist
+## Coding Standards
 
-- [ ] The change has a clear description and scope.
-- [ ] Setup and configuration instructions are updated when needed.
-- [ ] Tests or reproducible manual verification are included.
-- [ ] Screenshots are included for user-interface changes, with secrets and personal data removed.
-- [ ] No API keys, credentials, private datasets, or personal information are committed.
-- [ ] Scientific, safety, and data-source claims include appropriate references.
-
-## Reporting bugs
-
-Include the repository version/commit, operating system or browser/device, exact steps to reproduce, expected behavior, actual behavior, and relevant sanitized logs.
-
-## Conduct and quality
-
-Be respectful and constructive. Do not submit fabricated test results, unsupported scientific claims, or changes that expose credentials or private data.
+- **Web (`src/`)**: Strict TypeScript, modular React functional components, Tailwind semantic tokens (`obsidian-*` and `professional-*`), and persisted Zustand state transitions with zero dead UI controls.
+- **Android Companion (`app/`)**: Kotlin + Jetpack Compose + Material Design 3 + Room MVVM architecture with `Modifier.testTag` coverage on interactive controls.
+- **Security**: Never commit `.env` files, real API secrets, or real PII/PCI payloads.

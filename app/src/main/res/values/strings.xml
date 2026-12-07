@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AegisGate</string>
+    <string name="gateway_subtitle">Enterprise AI Security Gateway</string>
+    <string name="nav_command">Command</string>
+    <string name="nav_dlp_masking">DLP</string>
+    <string name="nav_smart_routing">Routing</string>
+    <string name="nav_audit_vault">Vault</string>
+    <string name="zdr_enforced_badge">ZDR ACTIVE</string>
+    <string name="repo_details_action">Web Repo</string>
+    <string name="repo_sheet_title">GitHub Web Repo Blueprint</string>
+    <string name="repo_sheet_subtitle">Copy-ready metadata for publishing AegisGate Web (React + TypeScript + PWA) on GitHub.</string>
+</resources>

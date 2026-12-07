@@ -1,0 +1,17 @@
+{
+  "name": "AegisGate — Enterprise AI Security Gateway",
+  "short_name": "AegisGate",
+  "description": "Zero-Trust Enterprise AI Security Gateway & Token Governance Web Control Plane: real-time DLP masking, smart model routing, and HSM audit vault.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

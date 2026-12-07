@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="160dp"
+    android:viewportWidth="360"
+    android:viewportHeight="160">
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1"
+        android:pathData="M0,40 L360,40 M0,80 L360,80 M0,120 L360,120 M60,0 L60,160 M120,0 L120,160 M180,0 L180,160 M240,0 L240,160 M300,0 L300,160" />
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.5"
+        android:pathData="M24,45 L145,80 M24,80 L145,80 M24,115 L145,80" />
+    <path
+        android:strokeColor="#34D399"
+        android:strokeWidth="2.5"
+        android:pathData="M215,80 L336,40 M215,80 L336,80 M215,80 L336,120" />
+    <path
+        android:fillColor="#1E293B"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3"
+        android:pathData="M180,28 L220,52 L220,108 L180,132 L140,108 L140,52 Z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M180,50 L202,62 L202,92 C202,104 192,113 180,118 C168,113 158,104 158,92 L158,62 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M180,58 L195,66 L195,90 C195,98 188,105 180,109 C172,105 165,98 165,90 L165,66 Z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M24,45 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M24,80 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M24,115 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M336,40 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M336,80 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M336,120 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" />
+</vector>

@@ -1,0 +1,35 @@
+# Dependencies & Web build outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Android / Gradle build outputs
+*.iml
+.gradle/
+.kotlin/
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# Secrets & Keystores (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+local.properties
+/local.properties
+debug.keystore
+*.jks
+*.keystore
+
+# OS artifacts
+.DS_Store
+Thumbs.db

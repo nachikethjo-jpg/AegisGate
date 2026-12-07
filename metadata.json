@@ -1,0 +1,6 @@
+{
+  "name": "AegisGate",
+  "description": "Enterprise Token Governance & Zero-Trust AI Security Gateway for real-time DLP token masking, GDPR/PIPL ring-fencing, budget optimization, and smart model routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

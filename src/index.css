@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #0F172A; /* obsidian.bg */
+  color: #F1F5F9; /* TextPrimaryDark */
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold;
+  }
+}
+
+.glass-card {
+  @apply bg-obsidian-surface/60 backdrop-blur-md border border-obsidian-outline/30 rounded-2xl;
+}
+
+.cyber-gradient {
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+}
